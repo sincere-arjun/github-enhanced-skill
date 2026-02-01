@@ -1,0 +1,49 @@
+{
+  "name": "@secureskills/github-enhanced",
+  "version": "1.0.0",
+  "description": "Advanced GitHub CLI wrapper with agent-friendly features. Verified by SecureSkills.",
+  "main": "gh-enhanced.js",
+  "bin": {
+    "gh-enhanced": "./gh-enhanced.js"
+  },
+  "scripts": {
+    "test": "node gh-enhanced.js help"
+  },
+  "keywords": [
+    "github",
+    "gh",
+    "cli",
+    "openclaw",
+    "clawd",
+    "skill",
+    "git",
+    "pull-request",
+    "issues",
+    "ci",
+    "workflow",
+    "secureskills",
+    "verified",
+    "enhanced"
+  ],
+  "author": "OrionSecureSkills <orion@secureskills.io>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sincere-arjun/github-enhanced-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sincere-arjun/github-enhanced-skill/issues"
+  },
+  "homepage": "https://secureskills.io/skills/github-enhanced",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "secureskills": {
+    "verified": true,
+    "trustScore": 8.5,
+    "category": "Development",
+    "permissions": ["network", "filesystem", "process"],
+    "riskLevel": "high",
+    "requires": ["gh CLI"]
+  }
+}
